@@ -1,0 +1,65 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    /* Центрирует по горизонтали */
+    align-items: center;
+    /* Центрирует по вертикали */
+    height: 100vh;
+    /* Высота на весь экран */
+    margin: 0;
+    background: linear-gradient(blue, pink);
+}
+
+button {
+    width: 50px;
+    height: 50px;
+    font-size: 32px;
+    background: linear-gradient(rgb(1, 202, 91), rgb(216, 0, 36));
+    border-radius: 5px;
+}
+button:disabled {
+    opacity: 0.5;
+    cursor: not-allowed;
+}
+
+.counter {
+    position: relative;
+    display: flex;
+    justify-content: space-between;
+    /* Центрирует по горизонтали */
+    align-items: center;
+    /* Центрирует по вертикали */
+    width: 300px;
+    height: 50px;
+}
+
+.alert-box {
+    width: 300px;
+    height: 50px;
+    border-radius: 5px;
+    display: flex;
+    justify-content: center;
+    /* Центрирует по горизонтали */
+    align-items: center;
+    text-align: center;
+    font-weight: bold;
+}
+
+#result {
+    width: 200px;
+    height: 50px;
+    border-radius: 5px;
+    display: flex;
+    justify-content: center;
+    /* Центрирует по горизонтали */
+    align-items: center;
+    /* Центрирует по вертикали */
+    background: red;
+}
